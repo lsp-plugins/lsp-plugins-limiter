@@ -27,7 +27,7 @@ words: the more work should be done, the more CPU resources will be used. Beware
     </li>
     <li>
         Peak cutting algorithm which searches peaks above the threshold values and applies short gain reduction patches
-        to the signal. The form of patch is controlled by the <b>Mode</b> selector and it's length is controlled by 
+        to the signal. The form of patch is controlled by the <b>Mode</b> selector and its length is controlled by 
         the corresponding <b>Attack</b> and <b>Release</b> knobs. Note that <b>Lookahead</b> also affects these values:
         <b>Attack</b> can not be larger than <b>Lookahead</b> and <b>Release</b> can not be twice larger as <b>Lookahead</b>.
         Setting these values larger than allowed automatically makes them considered to be set to maximum possible values.
@@ -37,7 +37,7 @@ words: the more work should be done, the more CPU resources will be used. Beware
 <p>Simplified peak processing example is shown on the following picture:</p>
 <?php out_image('graph/limiter-reduction', 'Simplified peak processing example') ?>
 <p>
-	Of course, the output signal does not repeat the envelope form of input signal because it's amplitude is changed 
+	Of course, the output signal does not repeat the envelope form of input signal because its amplitude is changed 
 	smoothly, so in fact the form of output signal is more complicated.
 </p> 
 <p>
@@ -56,7 +56,7 @@ words: the more work should be done, the more CPU resources will be used. Beware
 <p>
 	On this image, sloping lines mean the transition part of the patch.
 	The flat cap in the middle before the peak is a half of attack time, the flat cap in the middle after the peak is a half of release time.
-	Also it's obvious that different envelope forms differently affect dynamics of the signal.
+	Also its obvious that different envelope forms differently affect dynamics of the signal.
 </p>
 
 <p><b>Controls:</b></p>
@@ -111,11 +111,11 @@ words: the more work should be done, the more CPU resources will be used. Beware
 <ul>
 	<li>
 		<b>Attack</b> - allows to control how the raise of the input signal affects the ALR envelope curve. 
-		The more value, the more quickly the envelope goes to it's maximum.
+		The more value, the more quickly the envelope goes to its maximum.
 	</li>
 	<li>
 		<b>Release</b> - allows to control how the fall of the input signal affect the ALR envelope curve. 
-		The more value, the more quickly the envelope goes to it's minimum.
+		The more value, the more quickly the envelope goes to its minimum.
 	</li>
 	<li>
 		<b>Knee</b> - allows to control the threshold of the ALR gain curve and, in fact, adjust the balance between
