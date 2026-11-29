@@ -56,7 +56,7 @@ words: the more work should be done, the more CPU resources will be used. Beware
 <p>
 	On this image, sloping lines mean the transition part of the patch.
 	The flat cap in the middle before the peak is a half of attack time, the flat cap in the middle after the peak is a half of release time.
-	Also its obvious that different envelope forms differently affect dynamics of the signal.
+	Also, it's obvious that different envelope forms affect the dynamics of the signal in different ways.
 </p>
 
 <p><b>Controls:</b></p>
